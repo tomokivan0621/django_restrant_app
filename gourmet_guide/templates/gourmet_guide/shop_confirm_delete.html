@@ -1,0 +1,15 @@
+{% extends "./base.html" %}
+
+
+{% block content %}
+<h1>お店情報の削除</h1>
+<p>「{{ object.name }}」を削除しますか？</p>
+<form action="" method="POST">
+  {% csrf_token %}
+  {{ form.as_p }}
+  <button type="submit" class="submit delite">
+    削除
+  </button>
+</form>
+<a href="javascript:history.back()">&lt;戻る</a>
+{% endblock %}
